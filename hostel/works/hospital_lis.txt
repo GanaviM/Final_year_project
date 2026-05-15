@@ -1,0 +1,125 @@
+Sl No District Name of the Facility Category
+1 Hassan HIMS Room No 5 Booth 2 Government
+2 Hassan Taluk Hospital Sakleshapura Government
+3 Hassan Arasikere Taluk Hospital Government
+4 Hassan HIMS Room No 9 Booth 4 Government
+5 Hassan Aluru Taluk Hospital Government
+6 Hassan HIMS Room No 241 Booth 3 Government
+7 Hassan Hirisave Hospital Boot 2 Government
+8 Hassan Arkalgud TH Booth 2 Government
+9 Hassan Gandasi Hospital Covaxin Government
+10 Hassan Chikkuru Government
+11 Hassan SDM Covaxin Booth Private
+12 Hassan Arkalgud Taluk Hospital Government
+13 Hassan Holenarsipura Taluk Hospital-2 Government
+14 Hassan Shanthigrama Hospital Government
+15 Hassan Halebeedu CHC Government
+16 Hassan Mosalehosalli Covaxin Booth Government
+17 Hassan Shravanabelagola Booth 2 Government
+18 Hassan Channarayapatna Taluk Hospital Government
+19 Hassan Konanuru Booth 2 Government
+20 Hassan Shravanabelagula Hospital Government
+21 Hassan Vathsalya Hospital Private
+22 Hassan Honnavara Hospital Government
+23 Hassan Changadihalli Hospital Government
+24 Hassan Huvinahalli Kaval PHC Government
+25 Hassan Hetturu Hospital Government
+26 Hassan Nuggehalli Hospital Government
+27 Hassan Javagal Hospital Government
+28 Hassan Kalkere Hospital Government
+29 Hassan Santhekoppalu Hospital Government
+30 Hassan Taluk Hospital Belur Government
+31 Hassan Adagur Hospital COVAXIN Government
+32 Hassan Dudda Hospital Booth 2 Government
+33 Hassan Handrangi Hospital Government
+34 Hassan Keralapura Hospital Government
+35 Hassan Channarayapatna Hospital 2 Government
+36 Hassan Pensonmohalla UPHC Government
+37 Hassan Goruru Hospital COVAXIN Boot Government
+38 Hassan Paduvalahippe Hospital Government
+39 Hassan Attavarahosahalli PHC Government
+40 Hassan Dudda CHC Government
+41 Hassan Keragodu Hospital Government
+42 Hassan HIMS Court Building Booth CoV Government
+43 Hassan M Krishna Hospital UPHC Government
+44 Hassan Haranahalli Hospital Government
+ಕ ೋವಿಡ್ ಲಸಿಕಾಕರಣ ಕ ೋೇಂದ್ರಗಳು (COVID VACCINATION CENTRES)
+45 Hassan Beernahalli Hospital Government
+46 Hassan Agile Hospital PHC Government
+47 Hassan Mallipatna Government
+48 Hassan Arehalli Hospital Government
+49 Hassan Shashivala Hospital Government
+50 Hassan Doddabemmatti PHC Government
+51 Hassan Mani Multy Specialty Hospital Private
+52 Hassan Kantharaja Pura Hospital Government
+53 Hassan Malali Hospital Government
+54 Hassan Bagivalu Hospital Government
+55 Hassan Kundur Channapura Hospital Government
+56 Hassan Handralu Hospital Government
+57 Hassan J C Pura Hospital Covaxin Government
+58 Hassan Belagodu Hospital Government
+59 Hassan Doddamagge Hospital Government
+60 Hassan Hagare Hospital Government
+61 Hassan Heragu Booth 2 Government
+62 Hassan Nerlige Hospital Government
+63 Hassan Bannuru Hospital Government
+64 Hassan Ranga Nayakanakoppalu Hospital Government
+65 Hassan Hirisadarahalli Hospital Government
+66 Hassan Doddahalli Hospital Government
+67 Hassan JC Pura Hospital Government
+68 Hassan Baguru Hospital Government
+69 Hassan Mattanavile Hospital Government
+70 Hassan Mangala Private Hospital Private
+71 Hassan Hangarahalli Hospital Government
+72 Hassan Kanakatte Hospital Government
+73 Hassan Shukravara Santhe Hospital Government
+74 Hassan Gendehalli Hospital Government
+75 Hassan Arasikere TH Hospital Government
+76 Hassan Kowshika Hospital Government
+77 Hassan Girinagara Hospital Government
+78 Hassan Chikkakadaluru Hospital 1 Government
+79 Hassan Belawadi Hospital Government
+80 Hassan Halebeluru PHC Government
+81 Hassan Rudrapatna PHC Government
+82 Hassan Hulikal PHC Government
+83 Hassan Agraharagate Hospital Government
+84 Hassan SDM College Boot 2 Private
+85 Hassan Kenkere Hospital Government
+86 Hassan Uchangi PHC Government
+87 Hassan Akkanahalli Cross Hospital Government
+88 Hassan Gandasi Hospital Government
+89 Hassan Adihalli Government
+90 Hassan Anekere Hospital Government
+91 Hassan Ramanathapura PHC Hospital Government
+92 Hassan Hallimysore Hospital Government
+93 Hassan Banavara Hospital Government
+94 Hassan Kattepura PHC Government
+95 Hassan Kalyadi Hospital Government
+96 Hassan Kolgunda Hospital Government
+97 Hassan Sathenahalli Hospital Government
+98 Hassan Gowdagere Hospital Government
+99 Hassan Sc Yadavanahalli Government
+100 Hassan Muttigehirehalli Covaxin Booth Government
+101 Hassan Kelagalale PHC Government
+102 Hassan Chikkakadalur Booth 3 Government
+103 Hassan Kamasamudra Hospital Government
+104 Hassan SSM Hopsital Private
+105 Hassan Nitturu Hospital Government
+106 Hassan Bhageshapura Hospital Government
+107 Hassan Chakenahalli Hospital Government
+108 Hassan Hanbalu Hospital Government
+109 Hassan Doddakunche Hospital Government
+110 Hassan Karle Hospital Government
+111 Hassan Ganguru PHC Government
+112 Hassan Rayarakopplu Hospital Government
+113 Hassan Hanike PHC Government
+114 Hassan Ankpura Hospital Government
+115 Hassan Girikshetra Sub Center Booth Government
+116 Hassan Doddabeekanahalli PHC Government
+117 Hassan Halekote Hospital Government
+118 Hassan Tholalathore Hospital Government
+119 Hassan Bolakyatanahalli PHC Government
+120 Hassan Ballupet Hospital Government
+121 Hassan Hettagowdanahalli PHC Government
+122 Hassan Madalu Hospital Government
+123 Hassan Kallusadarahalli Hospital Governmen

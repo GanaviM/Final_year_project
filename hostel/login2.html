@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="css/stylelogin.css">
+	<link href="https://fonts.googleapis.com/css?family=Lobster|Montserrat" rel="stylesheet">
+	
+<style>
+
+body {font-family: Arial, Helvetica, sans-serif;}
+
+/* Full-width input fields */
+input[type=text], input[type=password] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Set a style for all buttons */
+button {
+  background-color: #000000;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* Extra styles for the cancel button */
+.cancelbtn {
+  width: auto;
+  padding: 10px 18px;
+  background-color: #f44336;
+}
+
+/* Center the image and position the close button */
+.imgcontainer {
+  text-align: center;
+  margin: 24px 0 12px 0;
+  position: relative;
+}
+
+img.avatar {
+  width: 8%;
+  border-radius: 5%;
+}
+
+.container {
+  padding: 10px;
+}
+
+span.psw {
+  color:black;
+  float: right;
+  padding-top: 16px;
+}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.6); /* Black w/ opacity */
+  padding-top: 120px;
+}
+
+/* Modal Content/Box */
+.modal-content {
+  background-color: #fefefe;
+  margin: 5% auto 15% auto; /* 5% from the top, 15% from the bottom and centered */
+  border: 1px solid #888;
+  width: 80%; /* Could be more or less, depending on screen size */
+}
+
+/* The Close Button (x) */
+.close {
+  position: absolute;
+  right: 25px;
+  top: 0px;
+  color: #000;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: red;
+  cursor: pointer;
+}
+
+
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  margin: 0px;
+  float: right;
+  width: 100%;
+  padding: 0px;
+  background: #141114;
+  /*background: #008489;*/
+  height: 35px;
+  color: white;
+  text-align: center;
+}
+
+/* Add Zoom Animation */
+.animate {
+  -webkit-animation: animatezoom 0.6s;
+  animation: animatezoom 0.6s
+}
+
+@-webkit-keyframes animatezoom {
+  from {-webkit-transform: scale(0)} 
+  to {-webkit-transform: scale(1)}
+}
+  
+@keyframes animatezoom {
+  from {transform: scale(0)} 
+  to {transform: scale(1)}
+}
+
+/* Change styles for span and cancel button on extra small screens */
+@media screen and (max-width: 300px) {
+  span.psw {
+     display: block;
+     float: none;
+  }
+  .cancelbtn {
+     width: 100%;
+  }
+}
+</style>
+</head>
+<body style="background: url('image/studmain.jpg');background-size: 100%">
+<header>
+		<nav>
+			<h1><img src="image/log1.png" width="30" height="30" border="0" alt="">Hostel Management System</h1>
+	
+			<table align="right">
+			<tr>
+			<td> <a href="../main/index.html"><strong><font size="" color="#ffffff">home</font></strong></a></td>
+			<td> <a href="http://localhost/hostel/login1.html"><strong><font size="" color="#ffffff">Admin Login</font></strong></a></td>
+                <td>&nbsp;</td><td>&nbsp;</td>
+				<td><a href="http://localhost/hostel/login2.html"><strong><font size="" color="#ffffff">Student Login</font></strong></a></td>
+			</tr>
+			</table>
+
+		</nav>
+	</header>
+
+
+
+<center><h2>Login Screen</h2></center>
+
+
+
+<div class="divider"></div>
+	<div class="loginbox">
+	<img src="image/avatar.png" width="50" height="50" border="0" alt="">
+
+        <h1>Student Login Here</h1>
+        <form action="http://localhost/hostel/login_check.php" method="POST">
+            <p>Email</p>
+            <input type="text" name="email" placeholder="Enter Email Address" required="required">
+            <p>Password</p>
+            <input type="password" name="psw" placeholder="Enter Password" required="required">
+            <input type="submit" name="stud_log" value="Login">     
+        </form>
+        
+    </div>
+
+
+<!-- ****************************************************************************************** -->
+<div id="id02" class="modal">
+  
+  <form class="modal-content animate" action="http://localhost/hostel/login_check.php" method="post">
+
+    <div class="imgcontainer">
+      <span onclick="document.getElementById('id02').style.display='none'" class="close" title="Close Modal">&times;</span>
+      <img src="image/user_log.png" alt="Avatar" class="avatar">
+    </div>
+    <div class="container">&nbsp; </div>
+
+<br>
+    <div class="container">
+      <label for="uname"><b>Username</b></label>
+      <input type="text" placeholder="Enter Username" name="email" required>
+
+      <label for="psw"><b>Password</b></label>
+      <input type="password" style="color: Red;" placeholder="Enter Password" name="psw" required>
+        
+      <button type="submit" name="stud_log">Login</button>
+      <label>
+        <input type="checkbox" checked="checked" name="remember"> Remember me
+      </label>
+    </div>
+
+    <div class="container" style="background-color:#f1f1f1">
+      <button type="button" onclick="document.getElementById('id01').style.display='none'" class="cancelbtn">Cancel</button>
+      <span class="psw">Forgot <a href="#">password?</a></span>
+    </div>
+  </form>
+</div>
+
+<script>
+// Get the modal
+var modal = document.getElementById('id02');
+
+// When the user clicks anywhere outside of the modal, close it
+window.onclick = function(event) {
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
+</script>
+
+
+
+<!--footer -->
+	<div class="footer" > 
+		<p>© 2022  All Rights Reserved |Design by Ideal Computer Education  <font size="2" color="">Ph : :9844438331</font></p>
+	 </div> 
+<!--/footer -->
+
+</body>
+</html>

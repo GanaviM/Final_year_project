@@ -1,0 +1,89 @@
+#include<stdio.h>
+#include<GL/glut.h>
+
+Static GLfloattheta[]={0.0, 0.0, 0.0};
+Static Glint axis =2;
+Static GLdoubleviewer[]={0.0,0.0,5.0};
+Int y[3][3];
+
+Void display()
+{
+glClear(GL_COLOR_BUFFER_BIT |GL_DEPTH_BUFFER_BIT)
+glLoadIDentity();
+gluLookAt(viewer[0], viewer[1], viewer[2]. 0.0, 0.0,0.0,0.0, 1.0, 0.0);
+glRotatef(theta[0], 1.0, 0.0, 0.0);
+glRotatef(theta[1], 0.0, 1.0, 0.0);
+glRotatef(theta[2], 0.0, 0.0, 1.0);
+for(i=0;i<N-1;i++)
+	      for(j=0;j<M-1;j++)
+	        {
+		glBegin(GL_QUADS);
+			glVertex2f(i, y[i][j],j);
+			glVertex2f(i, y[i+1][j],j);
+			glVertex2f(i, y[i+1][j+1],j);
+			glVertex2f(i, y[i][j+1],j);
+		glEnd();
+}
+glFlush();
+glSwapBuffers();
+}
+
+void mouse(int btn, int state, int x, int y)
+{
+if(btn==GLUT_LEFT_BUTTON && state==GLUT_DOWN)axis=0;
+	if(btn==GLUT_RIGHT_BUTTON && state==GLUT_DOWN) axis=1;
+	if(btn==GLUT_MIDDLE_BUTTON && state==GLUT_DOWN)axis=2;
+	theta[axis]+=2.0;
+	if(theta[axis]>360.0)
+		theta[axis]-=360.0;
+	display();
+
+}
+
+
+
+void myReshape(int w,int h)
+{
+	glViewport(0,0,w,h);
+	glMatrixMode(GL_PROJECTION);
+	glLoadIdentity();
+	if(w<=h)
+	     glFrustrum(-2.0,2.0,-2.0*(GLfloat)h/(GLfloat)w,2.0*(GLfloat)h/(GLfloat)w,2.0,20.0);
+           else
+	glFrustrum(-2.0,2.0,2.0*(GLfloat)w/(GLfloat)h,2.0*(GLfloat)w/(GLfloat)h,2.0,20.0);
+
+	glMatrixMode(GL_MODELVIEW);
+}
+
+Void keys(unsigned char key, int x, int y)
+{
+ if(key=='x')
+    viewer[0]-=1.0;
+if(key=='X')
+    viewer[0]+=1.0;
+if(key=='y')
+viewer[1]-=1.0;
+if(key=='Y')
+viewer[1]+=1.0;
+if(key=='z')
+viewer[2]-=1.0;
+if(key=='Z')
+viewer[2]+=1.0;
+display();
+}
+
+
+int main(int argc,char **argv)
+{
+	glutInit(&argc,argv);
+	glutInitDisplayMode(GLUT_DOUBLE|GLUT_RGB|GLUT_DEPTH);
+	glutInitWindowSize(500,500);
+	glutCreateWindow("interactive mesh display");
+	glutReshapeFunc(myReshape);
+	glutDisplayFunc(display);
+	glutMouseFunc(mouse);
+glutKeyboardFunc(keys);
+glEnable(GL_DEPTH_TEST);
+	glutMainLoop();
+	}
+

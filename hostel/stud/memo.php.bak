@@ -1,0 +1,71 @@
+
+<?php
+	include_once("head.php");
+	$ch=0;
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- <link rel="stylesheet" type="text/css" href="css/stylelogin.css"> -->
+		<link rel="stylesheet" type="text/css" href="../css/styleapply.css">
+	<link href="https://fonts.googleapis.com/css?family=Lobster|Montserrat" rel="stylesheet">
+	<title>Memo| Stud Panel | Student Governance</title>
+</head>
+<body style="background: url('../image/studmain.jpg');background-size: 100%">
+
+
+
+   
+<center><h3 class="title">Memo Declared</h3></center> 
+  <div class="table-wrapper-scroll-y my-custom-scrollbar">                                
+		<table>
+			<tr style="background-color:#f99ffb;">
+				<th align = "center">Sl No</th>
+				<th align = "center">Date</th>
+				<th align = "center">look</th>
+				<th align = "center">Memo</th>
+				
+				<th align = "center">Status</th>
+				<th align = "center">Delete</th>
+	
+			</tr>
+
+			<?php
+		$result = mysqli_query($con,"SELECT * from memo where sid=$stud[look]");
+                $i=0;
+				while ($stud = mysqli_fetch_assoc($result)) {
+		       echo"<form method='POST' action= '' >";
+						 print "<input type='hidden' name='date' value='$stud[date]'>";
+						 print "<input type='hidden' name='look' value='$stud[look]'>";
+					$i+=1;
+					echo "<tr>";
+					echo "<td>".$i."</td>";
+					echo "<td>".$stud['date']."</td>";
+					echo "<td>".$stud['look']."</td>";
+					echo "<td>".$stud['reson']."</td>";
+					echo "<td>".$stud['status']."</td>";
+									
+            echo "<td><Button style='background: #ff9797'; class='btn btn--radius btn--red' name='del'>Delete</Button></td>";
+            	echo "</tr>";
+                     echo"</form>";
+				}
+
+
+			?>
+
+		</table>
+		
+	</div>	
+
+<?php
+}
+	?>
+
+
+
+
+
+</body>
+</html>
